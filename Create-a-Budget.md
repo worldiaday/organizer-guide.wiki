@@ -24,7 +24,7 @@ Below is a breakdown average for essential costs based on estimates from previou
 The average total overall to run a World IA Day celebration was around $3,000 in 2016, but ranged from $600 - $9,000 depending on venue size, number of attendees, and types of expenses. We have even had organizers over the years secure in-kind sponsorship to fund their entire celebration!
 
 ## Creating Your Budget
-Especially for new locations or location organizers who have limited event-planning experience, figuring out an appropriate budget can sometimes be tricky. Please see our budget template as a good place to start.
+Especially for new locations or location organizers who have limited event-planning experience, figuring out an appropriate budget can sometimes be tricky. Please see our [budget template](https://drive.google.com/open?id=1xzoZakOEnPWtNcXJGPXyeMr4FBkduF_fV-FPRmWLHOA) as a good place to start.
 
 We are always happy to help work through this with you. If you need support in deciding what’s essential vs. nonessential, where to best allocate your sponsorship money, or any other questions regarding your budget, please do not hesitate to reach out to your regional director or the global team at: global@worldiaday.org. 
 
