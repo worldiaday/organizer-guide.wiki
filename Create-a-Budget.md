@@ -18,9 +18,9 @@ We often find that universities, schools, and libraries are good places to look 
 
 Below is a breakdown average for essential costs based on estimates from previous World IA Day celebrations (shown in USD):
 
-Venue - $855
-AV - $756
-Supplies/Printing - $390
+* Venue - 55
+* AV - 56
+* Supplies/Printing - 90
  
 The average total overall to run a World IA Day celebration was around $3,000 in 2016, but ranged from $600 - $9,000 depending on venue size, number of attendees, and types of expenses. We have even had organizers over the years secure in-kind sponsorship to fund their entire celebration!
 
