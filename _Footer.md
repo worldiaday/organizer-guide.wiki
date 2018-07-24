@@ -1,0 +1,1 @@
+2012-2018. [Information Architecture Institute](https://www.iainstitute.org) / [World Information Architecture Day](https://www.worldiaday.org)
